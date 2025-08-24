@@ -1,0 +1,20 @@
+/* Center the app container */
+div {
+  text-align: center;
+  margin: 20px auto;
+  font-family: Arial, sans-serif;
+}
+
+/* Style the main heading */
+h1 {
+  color: #4CAF50;
+  font-size: 2em;
+  margin-bottom: 20px;
+}
+
+/* Optional: add a subtle background to the page */
+body {
+  background-color: #f5f5f5;
+  margin: 0;
+  padding: 0;
+}
